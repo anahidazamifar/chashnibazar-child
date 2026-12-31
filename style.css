@@ -3,3 +3,14 @@ Theme Name: WoodMart Child - ChashniBazar
 Template: woodmart
 Version: 1.0.0
 */
+/* جمع و جور کردن دکمه دسته بندی کالاها */
+.wd-header-cats .menu-opener {
+    min-width: auto !important;
+    width: auto !important;
+    gap: 10px;
+    padding-inline: 18px !important;
+}
+
+.wd-header-cats .menu-open-label {
+    flex: 0 0 auto !important;
+}
